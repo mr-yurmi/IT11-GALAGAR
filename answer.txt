@@ -1,0 +1,11 @@
+(Question 1)
+They install the main Git program along with helpful tools like a graphical interface and a terminal-based wrapper.
+
+(Question 2)
+A programmer uses the command line because it offers more control, speed, and flexibility for running commands, automating tasks, and managing files or code efficiently.
+
+(Question 3)
+When you type pwd, the shell prints the current working directory path (the folder you are currently in).
+
+(Question 4)
+The automatically added file is a text file with the extension .md (README.md), and its contents usually contain a short description of the project or repository.
